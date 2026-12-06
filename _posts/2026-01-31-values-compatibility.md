@@ -10,7 +10,7 @@ Attraction and circumstance bring people together. What keeps them together is u
 
 Values are our differentiating, deep-rooted preferences. They range from the temperamental to the ethical; from needing routine to feel grounded, to prioritizing loyalty over self-interest. What unifies them is not their moral weight, but their reliability under tradeoff: when something has to give, the same thing gives again and again.
 
-Silence vs stimulation, novelty vs routine, optimization vs ease, rootedness vs mobility... these lead to different decisions and ultimately different lives. The sharpest way to express a value is often as a choice between competing goods rather than clear good vs bad, as in: "I care more about getting a full night of sleep than waking up to see the sunrise."
+Silence vs stimulation, novelty vs routine, optimization vs ease, rootedness vs mobility... these lead to different decisions and ultimately different lives. The sharpest way to express a value is often as a choice between competing goods rather than clear good vs bad, as in: "I care more about getting a full night of sleep than waking up to see the sunrise, even though both sound wonderful."
 
 Deep-rooted here means durable and salient: preferences that persist across years and surface almost daily. For example, I'm most productive in complete silence: no music, no background noise. This has been true for decades.
 
